@@ -1,0 +1,6 @@
+{
+  "boards": [
+    {"source": "greenhouse", "board": "greenhouse", "company": "Greenhouse"},
+    {"source": "lever", "board": "figfinancial", "company": "Fig"}
+  ]
+}
